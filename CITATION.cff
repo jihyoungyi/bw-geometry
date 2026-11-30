@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software or decomposition in research, please cite the paper in preferred-citation."
+type: software
+title: "bw-geometry: Bures-Wasserstein energy allocation for feature operators"
+version: 0.1.0
+authors:
+  - family-names: Yi
+    given-names: Jihyoung
+    affiliation: University of Waterloo
+  - family-names: Wang
+    given-names: Zhou
+    affiliation: University of Waterloo
+license: MIT
+url: "https://github.com/jihyoungyi/bw-geometry"
+repository-code: "https://github.com/jihyoungyi/bw-geometry"
+preferred-citation:
+  type: article
+  title: "Geometric Decomposition of Generative Feature Shift with an Application to Classifier-Free Guidance Scheduling"
+  authors:
+    - family-names: Yi
+      given-names: Jihyoung
+    - family-names: Wang
+      given-names: Zhou
+  journal: arXiv
+  year: 2026
+  doi: "10.48550/arXiv.2611.36791"
+  url: "https://arxiv.org/abs/2611.36791"

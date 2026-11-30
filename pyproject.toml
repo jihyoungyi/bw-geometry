@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bw-feature-geometry"
+version = "0.1.0"
+description = "Reference-anchored Bures-Wasserstein energy allocation for feature operators"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23"]
+authors = [
+    {name = "Jihyoung Yi"},
+    {name = "Zhou Wang"},
+]
+keywords = ["Bures–Wasserstein geometry", "generative model evaluation", "Riemannian geometry"]
+
+[project.urls]
+Homepage = "https://github.com/jihyoungyi/bw-geometry"
+Repository = "https://github.com/jihyoungyi/bw-geometry"
+Paper = "https://arxiv.org/abs/2611.36791"
+Documentation = "https://github.com/jihyoungyi/bw-geometry/blob/main/README.md"
+Issues = "https://github.com/jihyoungyi/bw-geometry/issues"
+
+[tool.setuptools]
+py-modules = ["bw_geometry"]
